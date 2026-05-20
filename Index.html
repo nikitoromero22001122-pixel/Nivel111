@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comunidad Nivel111</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background-color: #1e1e1e;
+            max-width: 550px;
+            width: 100%;
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 4px 12px rgba(74, 222, 128, 0.05);
+            border-top: 8px solid #ff6600;
+            text-align: center;
+        }
+        .logo-area {
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+            margin-bottom: 25px;
+            letter-spacing: -1px;
+        }
+        .logo-area span {
+            color: #ff6600;
+        }
+        .welcome-text {
+            font-size: 17px;
+            line-height: 1.6;
+            color: #b3b3b3;
+            margin-bottom: 35px;
+        }
+        .highlight-names {
+            font-weight: 700;
+            color: #4ade80;
+            border-bottom: 2px dashed #4ade80;
+            padding-bottom: 1px;
+        }
+        .section-title {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #888888;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .channel-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.25s ease;
+            background-color: #2a2a2a;
+            border: 1px solid #3a3a3a;
+            color: #ff6600;
+        }
+        .channel-link:hover {
+            background-color: #222222;
+            color: #4ade80;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(74, 222, 128, 0.15);
+            border-color: #4ade80;
+        }
+        .channel-name {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .arrow {
+            font-size: 18px;
+            transition: transform 0.25s ease;
+        }
+        .channel-link:hover .arrow {
+            transform: translateX(4px);
+        }
+        footer {
+            margin-top: 35px;
+            font-size: 13px;
+            color: #555555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="logo-area">nivel<span>111</span></div>
+        
+        <p class="welcome-text">
+            Bienvenido a la comunidad de nivel111. Aca la pasaras bien con nuestros seguidores, los mas destacados son: <span class="highlight-names">Franco, el gorila, meman, y otro mas</span>. Unete a los directos y juega con nosotros.
+        </p>
+
+        <div class="section-title">Nuestros Canales</div>
+        
+        <div class="links-container">
+            <a href="https://www.twitch.tv/nivel1111" target="_blank" class="channel-link">
+                <span class="channel-name">🟪 Twitch</span>
+                <span class="arrow">→</span>
+            </a>
+            
+            <a href="https://discord.gg/aeY97pSD" target="_blank" class="channel-link">
+                <span class="channel-name">🟦 Discord</span>
+                <span class="arrow">→</span>
+            </a>
+            
+            <a href="https://chat.whatsapp.com/BbdsfMwdlx8Fc2LNxDxO9A" target="_blank" class="channel-link">
+                <span class="channel-name">🟩 WhatsApp</span>
+                <span class="arrow">→</span>
+            </a>
+            
+            <a href="https://www.tiktok.com/@nivel.111?_r=1&_t=ZS-96Rzfd4ahco" target="_blank" class="channel-link">
+                <span class="channel-name">⬛ TikTok</span>
+                <span class="arrow">→</span>
+            </a>
+        </div>
+
+        <footer>© 2026 Comunidad nivel111</footer>
+    </div>
+
+</body>
+</html>
